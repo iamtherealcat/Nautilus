@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E8A458CC-8EF3-59AE-89DE-7DFE8D2CCD74}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Nautilus</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Nautilus</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="..\CMakeLists.txt" />
+    <None Include="..\LICENSES.md" />
+    <None Include="..\README.md" />
+    <None Include="..\build.ps1" />
+    <None Include="data\app.ico" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\Inter400.ttf" />
+    <None Include="data\fonts\Inter500.ttf" />
+    <None Include="data\fonts\Inter600.ttf" />
+    <None Include="data\fonts\Inter700.ttf" />
+    <None Include="data\fonts\InterText400.ttf" />
+    <None Include="data\fonts\InterText500.ttf" />
+    <None Include="data\shaders\chrome.hlsl" />
+    <None Include="data\shaders\clouds.hlsl" />
+    <None Include="data\shaders\focus.hlsl" />
+    <None Include="data\shaders\night.hlsl" />
+    <None Include="data\shaders\toggle.hlsl" />
+    <None Include="data\shaders\tone.hlsl" />
+    <None Include="settings\Project.props" />
+    <None Include="tests\tour.play" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\app.rc" />
+    <ResourceCompile Include="data\menu.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h" />
+    <ClInclude Include="headers\base.hpp" />
+    <ClInclude Include="headers\canvas.hpp" />
+    <ClInclude Include="headers\controls.hpp" />
+    <ClInclude Include="headers\gpu.hpp" />
+    <ClInclude Include="headers\host.hpp" />
+    <ClInclude Include="headers\hud.hpp" />
+    <ClInclude Include="headers\icons.hpp" />
+    <ClInclude Include="headers\kern.hpp" />
+    <ClInclude Include="headers\menu.hpp" />
+    <ClInclude Include="headers\renderer.hpp" />
+    <ClInclude Include="headers\shape.hpp" />
+    <ClInclude Include="headers\sound.hpp" />
+    <ClInclude Include="headers\theme.hpp" />
+    <ClInclude Include="settings\settings.hpp" />
+    <ClInclude Include="settings\words.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\canvas.cpp" />
+    <ClCompile Include="helpers\dialogs.cpp" />
+    <ClCompile Include="helpers\gpu.cpp" />
+    <ClCompile Include="helpers\host.cpp" />
+    <ClCompile Include="helpers\hud.cpp" />
+    <ClCompile Include="helpers\kern.cpp" />
+    <ClCompile Include="helpers\pages.cpp" />
+    <ClCompile Include="helpers\shape.cpp" />
+    <ClCompile Include="helpers\sound.cpp" />
+    <ClCompile Include="helpers\theme.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="settings\settings.cpp" />
+    <ClCompile Include="settings\words.cpp" />
+    <ClCompile Include="widgets\controls.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

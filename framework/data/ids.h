@@ -1,0 +1,13 @@
+#pragma once
+#define FONT_400 100
+#define FONT_500 101
+#define FONT_600 102
+#define FONT_700 103
+#define FONT_TEXT400 104
+#define FONT_TEXT500 105
+#define SHADER_TOGGLE 110
+#define SHADER_NIGHT 111
+#define SHADER_TONE 112
+#define SHADER_CHROME 113
+#define SHADER_CLOUDS 114
+#define SHADER_FOCUS 115
