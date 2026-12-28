@@ -1,4 +1,4 @@
-# Written by tools/tour.py; `cmd` lines are those of Menu::Command
+# `cmd` lines are those of Menu::Command
 0 cmd intro
 0 move 1500 900
 175 move 1500 900

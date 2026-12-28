@@ -35,7 +35,7 @@ cmake --build build/cmake --config Release
 
 Open [gui.cpp](framework/gui.cpp) for the interface or [main.cpp](framework/main.cpp) for the Windows host. The [Visual Studio project](framework/Nautilus.vcxproj) groups [headers](framework/headers), [helpers](framework/helpers), [widgets](framework/widgets), [settings](framework/settings), [resources](framework/data) and [input tests](framework/tests). The [property sheet](framework/settings/Project.props) defines the build paths. [Dear ImGui](thirdparty/imgui) is included.
 
-The [settings](framework/settings/settings.hpp) define the ranges. The [shaders](framework/data/shaders) draw the controls and transitions. [Tools](tools) contains optional scripts for the icons and test tour.
+The [settings](framework/settings/settings.hpp) define the ranges. The [shaders](framework/data/shaders) draw the controls and transitions.
 
 ## Credits
 

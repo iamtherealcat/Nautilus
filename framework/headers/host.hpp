@@ -53,7 +53,7 @@ struct App {
 //   --selftest [frames]            random input without a window, returns 0 when nothing failed (3 a font, 20 a wrong coordinate, 21 too
 //                                  many popups); --seed n for other input, --with <script> runs its cmd lines meanwhile
 //   --near x,y                     the live menu on the monitor of this point; the keyboard stays with the other program
-//   --hidden [--size 1920x1040]    the live program in a real window that lies beyond the monitors (tools/live.py operates it)
+//   --hidden [--size 1920x1040]    the live program in a real window that lies beyond the monitors
 // Script lines: "<frame> move x y", "down [button]", "up [button]", "wheel v", "key <name> [down|up]", "text ...", "clip ..." (what paste finds),
 // "size w h", "cmd ...". The pointer moves on a straight line between two moves. "press x y" holds the left button at
 // this place until "release", while the drawn pointer goes on (recordings react a few frames late). "pointer small" draws

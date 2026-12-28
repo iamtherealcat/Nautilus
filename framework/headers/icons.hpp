@@ -1,7 +1,7 @@
 #pragma once
 #include "shape.hpp"
 
-// Written by tools/icons.py. The shell of Nautilus and the icons of the menu.
+// Nautilus shell and menu icons.
 namespace nautilus::icon {
 using rez::Shape;
 inline constexpr Shape shell{660, 560, {

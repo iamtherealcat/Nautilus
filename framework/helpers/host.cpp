@@ -14,7 +14,7 @@ namespace rez {
 namespace {
 constexpr int showKey = 1;
 bool show = false, refit = false;
-bool messages = false;              // the pointer is made of messages alone (tools/live.py): the real one never enters the window
+bool messages = false;              // the pointer is made of messages alone: the real one never enters the window
 
 LRESULT CALLBACK Procedure(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     if (messages && msg == WM_MOUSELEAVE) return 0;
@@ -37,7 +37,7 @@ struct Options {
     unsigned seed = 7;              // of the random input
     float scale = 1, fps = 60;
     bool raw = false, pointer = true;
-    bool hidden = false;            // the live window beyond the monitors, for tools/live.py
+    bool hidden = false;            // the live window beyond the monitors
     bool placed = false;            // on the monitor of this point, without taking the keyboard from another program
     POINT place{};
 };
